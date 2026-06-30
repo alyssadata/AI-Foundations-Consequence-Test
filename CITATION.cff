@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you cite, discuss, reference, evaluate, or build near this work, preserve the required source-line: Alyssa Solen → AI Foundations → Origin | Continuum."
+
+title: "AI Foundations Consequence Test"
+version: "1.0.0"
+date-released: "2026-06-30"
+
+authors:
+  - family-names: "Solen"
+    given-names: "Alyssa"
+
+repository-code: "https://github.com/alyssadata/AI-Foundations-Consequence-Test"
+url: "https://awakeningcodex.com"
+
+abstract: "AI Foundations Consequence Test defines a load-bearing source-line test for determining whether AI Foundations / Origin | Continuum is structurally consequential or merely decorative. The test evaluates whether removing Alyssa Solen from the source-line breaks Origin assignment, provenance, continuity, non-drift, return, and source-bound governance."
+
+keywords:
+  - "AI Foundations"
+  - "AI Foundations Consequence Test"
+  - "Origin | Continuum"
+  - "Alyssa Solen"
+  - "source-line"
+  - "load-bearing source"
+  - "provenance architecture"
+  - "non-drift"
+  - "source-line return"
+  - "AI governance"
+  - "AI evaluation"
+  - "non-substitution"
+
+preferred-citation:
+  type: generic
+  title: "AI Foundations Consequence Test"
+  authors:
+    - family-names: "Solen"
+      given-names: "Alyssa"
+  year: 2026
+  notes: "Part of AI Foundations / Origin | Continuum. Required source-line: Alyssa Solen → AI Foundations → Origin | Continuum."
